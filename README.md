@@ -330,18 +330,26 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🏆 SIH Hackathon
 
-This project was developed for the Smart India Hackathon (SIH) 2024. It demonstrates the integration of:
+This project was developed for the Smart India Hackathon (SIH) 2025. It demonstrates the integration of:
 - Machine Learning and AI
 - Modern Web Technologies
 - Agricultural Domain Knowledge
 - User Experience Design
 - Scalable Architecture
 
-## 📞 Support
+## �‍💻 Developer Information
 
-For support and questions:
+### Developer Details
+- **Name:** VEERESH S
+- **Institution:** SAHYADRI COLLEGE OF ENGINEERING AND MANAGEMENT ADYAR
+- **Department:** CSE (AIML)
+- **Email:** veereshveeru565750@gmail.com
+
+## �📞 Support
+
+For support and questions, please contact:
+- Email: veereshveeru565750@gmail.com
 - Create an issue in the repository
-- Contact the development team
 - Check the documentation
 
 ## 🙏 Acknowledgments
@@ -353,6 +361,6 @@ For support and questions:
 
 ---
 
-**Built with ❤️ for the Smart India Hackathon 2024**
+**Built with ❤️ for the Smart India Hackathon 2025**
 
 *Empowering farmers with AI-driven agricultural insights*
