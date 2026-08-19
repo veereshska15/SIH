@@ -1,366 +1,824 @@
-# Smart India Hackathon - Crop Recommendation System
+<div align="center">
 
-A comprehensive full-stack web and desktop application for intelligent crop recommendation using machine learning, AI-powered image analysis, and market intelligence. Built for the Smart India Hackathon (SIH) with modern technologies.
+<!-- ========================================================= -->
 
-## ✨ Features
+<!--                    3D HERO HEADER                         -->
 
-### 🤖 AI-Powered Crop Prediction
-- **Machine Learning Integration**: Uses trained ML models for accurate crop recommendations
-- **Multi-factor Analysis**: Considers soil nutrients, weather conditions, pH levels, and rainfall
-- **Confidence Scoring**: Provides confidence levels for each recommendation
-- **Real-time Processing**: Fast predictions with processing time tracking
+<!-- ========================================================= -->
 
-### 📸 Image Analysis & Disease Detection
-- **Computer Vision**: AI-powered pest and disease detection from crop images
-- **Instant Analysis**: Upload images for immediate health assessment
-- **Treatment Recommendations**: Provides specific treatment options and effectiveness ratings
-- **Severity Assessment**: Categorizes issues by severity (Low, Medium, High, Critical)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A12,30:0B3D2E,60:087F5B,100:00D084&height=220&section=header&text=🌾%20Smart%20Agriculture%20AI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%"/>
 
-### 📊 Market Intelligence
-- **Real-time Prices**: Current market prices for various crops
-- **Trend Analysis**: Price trends and market sentiment analysis
-- **Demand Forecasting**: Future demand predictions with confidence scores
-- **Weather Impact**: Analysis of weather conditions on crop markets
+<br/>
 
-### 🌍 Multi-Language Support
-- **10+ Languages**: Support for Hindi, Tamil, Telugu, Bengali, Gujarati, Marathi, Kannada, Malayalam, Punjabi, and English
-- **NLP Integration**: Natural language processing for local language support
-- **Voice Features**: Text-to-speech and voice-to-text capabilities
-- **Cultural Adaptation**: Region-specific crop information and recommendations
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2800&pause=900&color=00D084&center=true&vCenter=true&width=850&lines=AI-Powered+Crop+Recommendation+System;Smart+Farming+with+Machine+Learning;Crop+Disease+Detection;Market+Intelligence+for+Farmers;Multilingual+Agricultural+Assistance" />
 
-### 🔐 Secure Authentication
-- **JWT-based Auth**: Secure token-based authentication
-- **Role-based Access**: Support for farmers, advisors, and admin roles
-- **Profile Management**: Comprehensive user profile with farm details
-- **Data Security**: Encrypted data storage and transmission
+<br/>
 
-## 🛠️ Tech Stack
+<p>
+  <strong>🌱 Intelligent Agriculture • 🧠 Artificial Intelligence • 📈 Data-Driven Farming</strong>
+</p>
 
-### Frontend
-- **React.js 18**: Modern React with hooks and functional components
-- **Tailwind CSS**: Utility-first CSS framework for responsive design
-- **Framer Motion**: Smooth animations and transitions
-- **React Query**: Data fetching and caching
-- **React Hook Form**: Form handling and validation
-- **Lucide React**: Beautiful icon library
+<p>
+  <img src="https://img.shields.io/badge/Smart%20India%20Hackathon-SIH-00D084?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI%2FML-Enabled-00A86B?style=for-the-badge&logo=artificial-intelligence&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Full%20Stack-Application-087F5B?style=for-the-badge"/>
+</p>
 
-### Backend
-- **Node.js**: JavaScript runtime environment
-- **Express.js**: Web application framework
-- **MongoDB**: NoSQL database with Mongoose ODM
-- **JWT**: JSON Web Tokens for authentication
-- **Python Shell**: Integration with Python ML models
-- **Cloudinary**: Image storage and processing
-- **Multer**: File upload handling
+<p>
+  <a href="YOUR_LIVE_DEMO_URL">
+    <img src="https://img.shields.io/badge/🚀%20LIVE%20DEMO-00D084?style=for-the-badge"/>
+  </a>
+  &nbsp;
+  <a href="YOUR_DOCUMENTATION_URL">
+    <img src="https://img.shields.io/badge/📖%20DOCUMENTATION-087F5B?style=for-the-badge"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/veereshska15/SIH">
+    <img src="https://img.shields.io/badge/💻%20SOURCE%20CODE-111111?style=for-the-badge&logo=github"/>
+  </a>
+</p>
 
-### Machine Learning
-- **Python**: ML model development and inference
-- **Scikit-learn**: Machine learning algorithms
-- **Joblib**: Model serialization and loading
-- **Computer Vision**: Image analysis and processing
+<br/>
 
-### DevOps & Tools
-- **Concurrently**: Run multiple npm scripts simultaneously
-- **Nodemon**: Development server with auto-restart
-- **ESLint**: Code linting and formatting
-- **Git**: Version control
+> **An AI-powered agricultural intelligence platform designed to help farmers make smarter, data-driven decisions.**
 
-## 🚀 Quick Start
-
-### Prerequisites
-- Node.js (v16 or higher)
-- Python (v3.8 or higher)
-- MongoDB (local or cloud instance)
-- Git
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd crop_predication
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm run install-all
-   ```
-
-3. **Environment Setup**
-   ```bash
-   # Copy environment template
-   cp owner/env.example owner/.env
-   
-   # Edit the .env file with your configuration
-   nano owner/.env
-   ```
-
-4. **Configure Environment Variables**
-   ```env
-   # Server Configuration
-   PORT=5000
-   NODE_ENV=development
-   
-   # Database
-   MONGODB_URI=mongodb://localhost:27017/crop_prediction
-   
-   # JWT Configuration
-   JWT_SECRET=your_super_secret_jwt_key_here
-   JWT_EXPIRE=7d
-   
-   # Python ML Model Path
-   ML_MODEL_PATH=./ml_models/crop_recommendation_model.pkl
-   PYTHON_SCRIPT_PATH=./scripts/predict_crop.py
-   
-   # Cloudinary Configuration (for image uploads)
-   CLOUDINARY_CLOUD_NAME=your_cloudinary_cloud_name
-   CLOUDINARY_API_KEY=your_cloudinary_api_key
-   CLOUDINARY_API_SECRET=your_cloudinary_api_secret
-   
-   # External APIs
-   WEATHER_API_KEY=your_weather_api_key
-   MARKET_API_KEY=your_market_api_key
-   
-   # CORS
-   FRONTEND_URL=http://localhost:3000
-   ```
-
-5. **Start the application**
-   ```bash
-   # Development mode (runs both frontend and backend)
-   npm run dev
-   
-   # Or run separately:
-   # Backend only
-   npm run server
-   
-   # Frontend only
-   npm run client
-   ```
-
-6. **Access the application**
-   - Frontend: http://localhost:3000
-   - Backend API: http://localhost:5000
-   - API Health Check: http://localhost:5000/api/health
-
-## 📁 Project Structure
-
-```
-crop_predication/
-├── client/                 # React frontend
-│   ├── public/            # Static assets
-│   ├── src/
-│   │   ├── components/    # Reusable components
-│   │   ├── contexts/      # React contexts
-│   │   ├── pages/         # Page components
-│   │   ├── services/      # API services
-│   │   └── index.js       # Entry point
-│   ├── package.json
-│   └── tailwind.config.js
-├── owner/                 # Node.js backend
-│   ├── config/           # Configuration files
-│   ├── middleware/       # Express middleware
-│   ├── models/          # MongoDB models
-│   ├── routes/          # API routes
-│   ├── scripts/         # Python ML scripts
-│   ├── server.js        # Server entry point
-│   └── package.json
-├── ml_models/           # Trained ML models
-├── package.json         # Root package.json
-└── README.md
-```
-
-## 🔧 API Endpoints
-
-### Authentication
-- `POST /api/auth/register` - User registration
-- `POST /api/auth/login` - User login
-- `GET /api/auth/me` - Get current user
-- `GET /api/auth/logout` - User logout
-- `PUT /api/auth/updatepassword` - Update password
-
-### Predictions
-- `POST /api/predictions/crop` - Get crop prediction
-- `GET /api/predictions/history` - Get prediction history
-- `GET /api/predictions/:id` - Get specific prediction
-- `DELETE /api/predictions/:id` - Delete prediction
-- `GET /api/predictions/stats/overview` - Get prediction statistics
-
-### Image Analysis
-- `POST /api/images/analyze` - Analyze crop image
-- `GET /api/images/history` - Get analysis history
-- `GET /api/images/:id` - Get specific analysis
-- `DELETE /api/images/:id` - Delete analysis
-- `GET /api/images/stats/overview` - Get analysis statistics
-
-### Market Intelligence
-- `GET /api/market/prices` - Get market prices
-- `GET /api/market/trends` - Get market trends
-- `GET /api/market/demand-forecast` - Get demand forecast
-- `GET /api/market/weather-impact` - Get weather impact
-
-### NLP & Localization
-- `GET /api/nlp/languages` - Get supported languages
-- `POST /api/nlp/translate` - Translate text
-- `POST /api/nlp/local-recommendations` - Translate recommendations
-- `GET /api/nlp/crop-info/:crop/:language` - Get localized crop info
-
-### User Management
-- `GET /api/users/profile` - Get user profile
-- `PUT /api/users/profile` - Update user profile
-- `DELETE /api/users/profile` - Delete user account
-- `GET /api/users/stats` - Get user statistics
-
-## 🤖 Machine Learning Integration
-
-### Adding Your Trained Model
-
-1. **Place your model file** in the `owner/ml_models/` directory
-2. **Update the model path** in your `.env` file
-3. **Modify the prediction script** (`owner/scripts/predict_crop.py`) to load your model
-4. **Test the integration** using the prediction API
-
-### Model Requirements
-- **Format**: Pickle (.pkl) file
-- **Input Features**: nitrogen, phosphorus, potassium, temperature, humidity, pH, rainfall, soil_type
-- **Output**: Crop recommendations with confidence scores
-
-### Example Model Integration
-```python
-import pickle
-import numpy as np
-
-def load_model():
-    with open('path/to/your/model.pkl', 'rb') as f:
-        model = pickle.load(f)
-    return model
-
-def predict_crop(features):
-    model = load_model()
-    prediction = model.predict(features)
-    confidence = model.predict_proba(features)
-    return prediction, confidence
-```
-
-## 🌐 Deployment
-
-### Frontend Deployment (Vercel/Netlify)
-```bash
-cd client
-npm run build
-# Deploy the build folder
-```
-
-### Backend Deployment (Heroku/Railway)
-```bash
-cd owner
-# Set environment variables in your hosting platform
-# Deploy the owner folder
-```
-
-### Environment Variables for Production
-- Set `NODE_ENV=production`
-- Use production MongoDB URI
-- Configure production Cloudinary credentials
-- Set secure JWT secrets
-- Configure CORS for production domain
-
-## 🧪 Testing
-
-### Backend Testing
-```bash
-cd owner
-npm test
-```
-
-### Frontend Testing
-```bash
-cd client
-npm test
-```
-
-## 📱 Mobile Responsiveness
-
-The application is fully responsive and works seamlessly on:
-- Desktop computers
-- Tablets
-- Mobile phones
-- Various screen sizes and orientations
-
-## 🔒 Security Features
-
-- **JWT Authentication**: Secure token-based authentication
-- **Password Hashing**: Bcrypt for password security
-- **Input Validation**: Comprehensive input validation and sanitization
-- **Rate Limiting**: API rate limiting to prevent abuse
-- **CORS Protection**: Cross-origin resource sharing protection
-- **Helmet Security**: Security headers with Helmet.js
-- **Data Encryption**: Sensitive data encryption
-
-## 🌍 Localization Support
-
-### Supported Languages
-- English (en)
-- Hindi (hi)
-- Tamil (ta)
-- Telugu (te)
-- Bengali (bn)
-- Gujarati (gu)
-- Marathi (mr)
-- Kannada (kn)
-- Malayalam (ml)
-- Punjabi (pa)
-
-### Adding New Languages
-1. Update the language mapping in `client/src/contexts/LanguageContext.js`
-2. Add translations in `owner/routes/nlp.js`
-3. Update the language selector in the UI
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🏆 SIH Hackathon
-
-This project was developed for the Smart India Hackathon (SIH) 2025. It demonstrates the integration of:
-- Machine Learning and AI
-- Modern Web Technologies
-- Agricultural Domain Knowledge
-- User Experience Design
-- Scalable Architecture
-
-## �‍💻 Developer Information
-
-### Developer Details
-- **Name:** VEERESH S
-- **Institution:** SAHYADRI COLLEGE OF ENGINEERING AND MANAGEMENT ADYAR
-- **Department:** CSE (AIML)
-- **Email:** veereshveeru565750@gmail.com
-
-## �📞 Support
-
-For support and questions, please contact:
-- Email: veereshveeru565750@gmail.com
-- Create an issue in the repository
-- Check the documentation
-
-## 🙏 Acknowledgments
-
-- SmartFarm.ch for UI/UX inspiration
-- SIH Hackathon organizers
-- Open source community
-- Agricultural experts and farmers who provided domain knowledge
+</div>
 
 ---
 
-**Built with ❤️ for the Smart India Hackathon 2025**
+# 🌾 About The Project
 
-*Empowering farmers with AI-driven agricultural insights*
+**Smart Agriculture AI** is an intelligent agricultural decision-support platform developed for the **Smart India Hackathon (SIH)**.
+
+The platform combines **Artificial Intelligence, Machine Learning, computer vision, market intelligence, multilingual assistance, and modern web technologies** to provide farmers with useful agricultural insights.
+
+### 🎯 Core Objective
+
+The system aims to help farmers answer important questions such as:
+
+* 🌱 Which crop should I grow?
+* 🧪 Is my soil suitable for the selected crop?
+* 🩺 Is my crop affected by a disease?
+* 📈 What is the current market situation?
+* 🌐 Can agricultural information be provided in my preferred language?
+
+---
+
+# 🏆 Smart India Hackathon
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/🏆%20SMART%20INDIA%20HACKATHON-SIH-00D084?style=for-the-badge"/>
+
+### 🚀 Built for Innovation in Indian Agriculture
+
+</div>
+
+The project focuses on applying modern AI/ML technologies to real-world agricultural challenges.
+
+---
+
+# 📊 Project Statistics
+
+<div align="center">
+
+|       🧠 AI/ML       | 🌱 Crop Intelligence | 🩺 Disease Analysis |   🌐 Languages   |
+| :------------------: | :------------------: | :-----------------: | :--------------: |
+| **Machine Learning** |  **Recommendation**  |  **Image Analysis** | **Multilingual** |
+
+| 💻 Frontend |  ⚙️ Backend | 🗄️ Database |    🔌 APIs    |
+| :---------: | :---------: | :----------: | :-----------: |
+|  **React**  | **Node.js** |  **MongoDB** | **REST APIs** |
+
+</div>
+
+> **Note:** Replace these cards with actual numerical project statistics when available.
+
+---
+
+# 🧠 AI / ML Architecture
+
+```mermaid
+flowchart TD
+
+    A[👨‍🌾 Farmer Input] --> B[🌐 Web Application]
+
+    B --> C{AI Processing Layer}
+
+    C --> D[🌱 Crop Recommendation]
+    C --> E[🩺 Disease Detection]
+    C --> F[📈 Market Intelligence]
+
+    D --> G[🧠 ML Model]
+    E --> H[👁️ Computer Vision]
+    F --> I[📊 Market Data]
+
+    G --> J[🎯 Recommendation]
+    H --> K[🔍 Disease Result]
+    I --> L[📈 Market Insights]
+
+    J --> M[📱 Farmer Dashboard]
+    K --> M
+    L --> M
+
+    M --> N[🌐 Multilingual Assistance]
+```
+
+---
+
+# 🌱 Crop Recommendation Workflow
+
+```text
+              👨‍🌾 FARMER
+                  │
+                  ▼
+        ┌───────────────────┐
+        │   Input Details   │
+        │───────────────────│
+        │ Soil Parameters   │
+        │ Climate           │
+        │ Location          │
+        │ Environmental Data│
+        └─────────┬─────────┘
+                  │
+                  ▼
+        ┌───────────────────┐
+        │ Data Preprocessing│
+        └─────────┬─────────┘
+                  │
+                  ▼
+        ┌───────────────────┐
+        │   ML Prediction   │
+        │       🧠 AI       │
+        └─────────┬─────────┘
+                  │
+                  ▼
+        ┌───────────────────┐
+        │ Crop Recommendation│
+        └─────────┬─────────┘
+                  │
+                  ▼
+        ┌───────────────────┐
+        │ Confidence / Info │
+        └─────────┬─────────┘
+                  │
+                  ▼
+              🌾 RESULT
+```
+
+---
+
+# 📸 Application Screenshots
+
+<div align="center">
+
+### 🏠 Dashboard
+
+<img src="screenshots/dashboard.png" width="90%" alt="Dashboard"/>
+
+### 🌱 Crop Recommendation
+
+<img src="screenshots/crop-recommendation.png" width="90%" alt="Crop Recommendation"/>
+
+### 🩺 Disease Detection
+
+<img src="screenshots/disease-detection.png" width="90%" alt="Disease Detection"/>
+
+### 📈 Market Intelligence
+
+<img src="screenshots/market-intelligence.png" width="90%" alt="Market Intelligence"/>
+
+</div>
+
+> 📌 Add your actual screenshots inside the `screenshots/` folder.
+
+---
+
+# 🩺 AI Disease Detection
+
+The platform can provide image-based agricultural disease analysis.
+
+### 🔍 Workflow
+
+```text
+📷 Crop Image
+      ↓
+🧹 Image Preprocessing
+      ↓
+🧠 AI / Computer Vision Model
+      ↓
+🔍 Feature Analysis
+      ↓
+🩺 Disease Prediction
+      ↓
+💡 Agricultural Recommendation
+```
+
+### Key capabilities
+
+* 📷 Image-based analysis
+* 🧠 AI-assisted classification
+* 🔍 Disease identification
+* 📊 Prediction results
+* 💡 Actionable agricultural information
+
+---
+
+# 📈 Market Intelligence
+
+Farmers can use market-related information to make more informed agricultural decisions.
+
+### 📊 Intelligence Layer
+
+```text
+Market Data
+     │
+     ▼
+Data Processing
+     │
+     ▼
+Trend Analysis
+     │
+     ▼
+Market Insights
+     │
+     ▼
+Farmer Dashboard
+```
+
+### Features
+
+* 📈 Market trends
+* 🌾 Crop-related market information
+* 💰 Price-oriented insights
+* 📊 Data visualization
+* 🔎 Decision support
+
+---
+
+# 🌐 Multilingual Support
+
+Agricultural technology should be accessible to farmers regardless of language barriers.
+
+The platform is designed to support **multilingual agricultural assistance**.
+
+### 🌍 Language Layer
+
+```text
+Farmer
+  ↓
+Preferred Language
+  ↓
+AI / Translation Layer
+  ↓
+Agricultural Information
+  ↓
+Farmer-Friendly Response
+```
+
+---
+
+# 🛠️ Technology Stack
+
+<div align="center">
+
+## 🎨 Frontend
+
+<img src="https://skillicons.dev/icons?i=react,vite,html,css,js" />
+
+<br/><br/>
+
+## ⚙️ Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python" />
+
+<br/><br/>
+
+## 🧠 AI / Machine Learning
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn" />
+
+<br/><br/>
+
+## 🗄️ Database
+
+<img src="https://skillicons.dev/icons?i=mongodb" />
+
+<br/><br/>
+
+## 🔧 Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+
+</div>
+
+---
+
+# 🏗️ System Architecture
+
+```mermaid
+graph TB
+
+    USER[👨‍🌾 Farmer]
+
+    UI[🌐 React Frontend]
+
+    API[⚙️ Node.js + Express API]
+
+    AUTH[🔐 Authentication]
+
+    DB[(🗄️ MongoDB)]
+
+    ML[🧠 Python ML Service]
+
+    CV[👁️ Disease Detection]
+
+    MARKET[📈 Market Intelligence]
+
+    USER --> UI
+
+    UI --> API
+
+    API --> AUTH
+    API --> DB
+
+    API --> ML
+    API --> CV
+    API --> MARKET
+
+    ML --> API
+    CV --> API
+    MARKET --> API
+
+    API --> UI
+    UI --> USER
+```
+
+---
+
+# 🔌 API Documentation
+
+## Base URL
+
+```text
+http://localhost:5000/api
+```
+
+---
+
+## 🌱 Crop Recommendation
+
+### `POST /crop-recommendation`
+
+Request:
+
+```json
+{
+  "nitrogen": 90,
+  "phosphorus": 42,
+  "potassium": 43,
+  "temperature": 20.8,
+  "humidity": 82,
+  "ph": 6.5,
+  "rainfall": 202
+}
+```
+
+Response example:
+
+```json
+{
+  "success": true,
+  "recommendation": "Rice"
+}
+```
+
+---
+
+## 🩺 Disease Detection
+
+### `POST /disease-detection`
+
+```text
+Content-Type: multipart/form-data
+```
+
+Input:
+
+```text
+image = crop_image.jpg
+```
+
+Response:
+
+```json
+{
+  "success": true,
+  "disease": "Detected Disease",
+  "confidence": 0.94
+}
+```
+
+> Update these endpoint names and response formats according to your actual backend implementation.
+
+---
+
+# ⚙️ Installation & Setup
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/veereshska15/SIH.git
+```
+
+```bash
+cd SIH
+```
+
+---
+
+## 2️⃣ Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+---
+
+## 3️⃣ Install Backend Dependencies
+
+Navigate to the backend directory:
+
+```bash
+cd backend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+---
+
+## 4️⃣ Install Python Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## 5️⃣ Start Backend
+
+```bash
+npm start
+```
+
+or:
+
+```bash
+npm run dev
+```
+
+---
+
+## 6️⃣ Start Frontend
+
+```bash
+npm run dev
+```
+
+---
+
+# 🔐 Environment Variables
+
+Create a `.env` file.
+
+```env
+PORT=5000
+
+MONGODB_URI=your_mongodb_connection_string
+
+JWT_SECRET=your_secret_key
+
+API_KEY=your_api_key
+
+MODEL_PATH=your_model_path
+```
+
+### ⚠️ Security
+
+**Never commit `.env` files to GitHub.**
+
+Add this to `.gitignore`:
+
+```gitignore
+.env
+.env.local
+.env.production
+
+node_modules/
+
+__pycache__/
+*.pyc
+
+*.pkl
+*.joblib
+
+.DS_Store
+```
+
+### 🔒 Important
+
+If an API key has already been pushed publicly to GitHub:
+
+1. Revoke the exposed key.
+2. Generate a new key.
+3. Store it inside `.env`.
+4. Add `.env` to `.gitignore`.
+5. Remove the old secret from the repository history if necessary.
+
+---
+
+# 📂 Project Structure
+
+```text
+SIH/
+│
+├── 📁 frontend/
+│   ├── 📁 src/
+│   ├── 📁 components/
+│   ├── 📁 pages/
+│   ├── 📁 assets/
+│   └── package.json
+│
+├── 📁 backend/
+│   ├── 📁 routes/
+│   ├── 📁 controllers/
+│   ├── 📁 models/
+│   ├── 📁 middleware/
+│   └── server.js
+│
+├── 📁 ml/
+│   ├── 📁 models/
+│   ├── 📁 datasets/
+│   ├── 📁 notebooks/
+│   └── requirements.txt
+│
+├── 📁 screenshots/
+│
+├── 📄 README.md
+├── 📄 .gitignore
+└── 📄 package.json
+```
+
+> Adjust this structure to exactly match your repository.
+
+---
+
+# 🧪 Machine Learning Model
+
+The AI layer is designed around agricultural data and machine-learning workflows.
+
+### Pipeline
+
+```text
+📊 Dataset
+    ↓
+🧹 Data Cleaning
+    ↓
+🔄 Preprocessing
+    ↓
+✂️ Feature Selection
+    ↓
+🧠 Model Training
+    ↓
+🧪 Validation
+    ↓
+📈 Evaluation
+    ↓
+🚀 Deployment
+```
+
+### Model Components
+
+| Component         | Purpose                 |
+| ----------------- | ----------------------- |
+| 🌱 Crop Model     | Crop recommendation     |
+| 🩺 Vision Model   | Disease analysis        |
+| 📊 Market Layer   | Market intelligence     |
+| 🌐 Language Layer | Multilingual assistance |
+
+---
+
+# 📊 Performance & Results
+
+## Model Evaluation
+
+> ⚠️ Replace the following placeholders with your actual experimental results.
+
+| Metric    | Result |
+| --------- | -----: |
+| Accuracy  |  `XX%` |
+| Precision |  `XX%` |
+| Recall    |  `XX%` |
+| F1 Score  |  `XX%` |
+
+### 📈 Example Evaluation
+
+```text
+Accuracy
+████████████████████████████░░  XX%
+
+Precision
+██████████████████████████░░░░  XX%
+
+Recall
+██████████████████████████░░░░  XX%
+
+F1 Score
+██████████████████████████░░░░  XX%
+```
+
+**Do not publish fabricated performance numbers.** Use values calculated from your actual test dataset.
+
+---
+
+# 🗺️ Future Roadmap
+
+```text
+                    🚀 ROADMAP
+
+        ┌───────────────────────────┐
+        │       ✅ Current          │
+        │  Crop Recommendation      │
+        │  Disease Detection        │
+        │  Market Intelligence      │
+        └─────────────┬─────────────┘
+                      │
+                      ▼
+        ┌───────────────────────────┐
+        │       🔄 Phase 2          │
+        │  Weather Integration      │
+        │  Advanced Analytics       │
+        │  Better AI Models         │
+        └─────────────┬─────────────┘
+                      │
+                      ▼
+        ┌───────────────────────────┐
+        │       🚀 Phase 3          │
+        │  Mobile Application       │
+        │  IoT Integration          │
+        │  Voice Assistant           │
+        └─────────────┬─────────────┘
+                      │
+                      ▼
+        ┌───────────────────────────┐
+        │       🌍 Vision           │
+        │  Scalable Smart Farming   │
+        │  AI Agricultural Ecosystem│
+        └───────────────────────────┘
+```
+
+### Future Features
+
+* [ ] 🌦️ Real-time weather integration
+* [ ] 📡 IoT sensor integration
+* [ ] 📱 Android/iOS application
+* [ ] 🎙️ AI voice assistant
+* [ ] 🛰️ Satellite-based crop monitoring
+* [ ] 📊 Advanced predictive analytics
+* [ ] 🌾 Regional crop intelligence
+* [ ] 🤖 Advanced agricultural AI assistant
+
+---
+
+# 👥 Team
+
+<div align="center">
+
+### 🚀 Smart Agriculture AI Team
+
+| Member            | Role                           |
+| ----------------- | ------------------------------ |
+| **Veeresh S**     | AI/ML & Full-Stack Development |
+| **Team Member 2** | AI/ML                          |
+| **Team Member 3** | Backend / Database             |
+| **Team Member 4** | Frontend / UI                  |
+| **Team Member 5** | Research / Documentation       |
+
+</div>
+
+> Replace the placeholder team members with your actual SIH team.
+
+---
+
+# 🤝 Contribution
+
+Contributions are welcome.
+
+### 1️⃣ Fork
+
+```bash
+git fork https://github.com/veereshska15/SIH
+```
+
+### 2️⃣ Clone
+
+```bash
+git clone https://github.com/YOUR_USERNAME/SIH.git
+```
+
+### 3️⃣ Create a Branch
+
+```bash
+git checkout -b feature/new-feature
+```
+
+### 4️⃣ Commit
+
+```bash
+git add .
+git commit -m "feat: add new agricultural feature"
+```
+
+### 5️⃣ Push
+
+```bash
+git push origin feature/new-feature
+```
+
+### 6️⃣ Create Pull Request
+
+Open a Pull Request on GitHub.
+
+---
+
+# 📜 License
+
+This project is developed as part of the **Smart India Hackathon**.
+
+Add your selected license here.
+
+Example:
+
+```text
+MIT License
+```
+
+If using MIT, add the official `LICENSE` file to the repository.
+
+---
+
+# ⭐ Support The Project
+
+If you find this project useful:
+
+<div align="center">
+
+### ⭐ Star the Repository
+
+### 🍴 Fork the Project
+
+### 🐛 Report Issues
+
+### 💡 Suggest Features
+
+### 🤝 Contribute
+
+<br/>
+
+<a href="https://github.com/veereshska15/SIH">
+
+<img src="https://img.shields.io/github/stars/veereshska15/SIH?style=for-the-badge&logo=github&label=STARS"/>
+
+</a>
+
+<a href="https://github.com/veereshska15/SIH/fork">
+
+<img src="https://img.shields.io/github/forks/veereshska15/SIH?style=for-the-badge&logo=github&label=FORKS"/>
+
+</a>
+
+</div>
+
+---
+
+# 🌍 Vision
+
+<div align="center">
+
+## 🌱 From Data → Intelligence → Better Farming
+
+**Building technology that helps transform agriculture through Artificial Intelligence.**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D084,40:087F5B,70:0B3D2E,100:071A12&height=140&section=footer" width="100%"/>
+
+### Made with 🧠 AI + 💻 Technology + 🌾 Agriculture
+
+**Smart Agriculture AI | Smart India Hackathon**
+
+</div>
